@@ -1,3 +1,4 @@
+
 # 🔬 DataLens — High-Performance Data Analyzer
 
 A production-grade Streamlit-based data analysis platform designed to handle datasets from kilobytes to **2GB+** with optimized memory management, efficient computation, and beautiful visualizations.
@@ -435,3 +436,5 @@ python -m streamlit run app.py
 ```
 
 If `streamlit` is not recognized on Windows, use `python -m streamlit run app.py`.
+   =======
+   
